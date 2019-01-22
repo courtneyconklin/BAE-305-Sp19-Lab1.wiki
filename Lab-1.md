@@ -25,7 +25,7 @@ I am now including an image as an example:
 # Test Procedures
 1. Determined the actual resistance for each of the four resistors by using the Fluke and Generic DMM. 
 2. Measured the capacitance for each of the four capacitors by using the Fluke DMM and  capacitance meter. 
-3. Measured the value of V1 at 1.5V, 7.0V, and 12.0V with the Digital Multimeter. 
+3. Measured the value of V1 at 1.5V, 7.0V, and 12.0V on the D.C power supply with the Digital Multimeter. 
 4. Measured the value of V2 at 1.5V, 7.0V, and 12.0V with the Digital Multimeter.
 5. Used the Digital Multimeter to measure the actual voltage of the 5.0V output. 
 6. Measured the frequency and amplitude of the wave generated on the oscilloscope by counting the squares on the oscilloscope screen. Each square corresponded to 1V for the amplitude and 500 microseconds for the frequency. 
@@ -35,4 +35,4 @@ I am now including an image as an example:
 # Test Results
 
 # Discussion
-instruments agreed with each other and measurements from DMMs were similar to the dc power supply readings, the resistors, and capacitors. Measurements were in line with expected values with some slight variation
+The measurements that were gotten from each of the electronic equipment overall had very similar values to the expected values with only a slight variation. The Fluke and generic DMMs measured resistances that were within range of the calculated resistance values from the color band. The measured voltages from the DMMs on the D.C power supply were close to the voltage readings on the actual D.C power supply. Based on the data from the experiment, all of the instruments agreed with each other and the expected values. The lab successfully allowed for practice on using the equipment and becoming familiar with all of it.  
