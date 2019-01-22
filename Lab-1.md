@@ -14,8 +14,7 @@ The goal of this lab was to become familiar with how to use multiple pieces of e
 3. Plugged in the Direct Current Power Supply and became familiar with its controls. 
 4. Set the output of V1 and V2 on the D.C Power Supply to the following voltages: 1.5V, 7.0V, and 12.0V. 
 5. Created a circuit using the cables, the proto board, the function generator, and the oscilloscope in order to produce a 2kHz sine wave with maximum amplitude on the oscilloscope. 
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+
 # Test Equipment
 * Generic Digital Multimeter 
 * Fluke Digital Multimeter 
@@ -33,6 +32,6 @@ I am now including an image as an example:
 8. Measured the frequency and amplitude of the wave by using the measurement feature on the oscilloscope. 
 9. Measured the frequency and amplitude of the sine wave on the oscilloscope by using the Generic DMM and Fluke DMM. 
 # Test Results
-
+![](IMG_1567.jpg)
 # Discussion
 The measurements that were gotten from each of the electronic equipment overall had very similar values to the expected values with only a slight variation. The Fluke and generic DMMs measured resistances that were within range of the calculated resistance values from the color band. The measured voltages from the DMMs on the D.C power supply were close to the voltage readings on the actual D.C power supply. Based on the data from the experiment, all of the instruments agreed with each other and the expected values. The lab successfully allowed for practice on using the equipment and becoming familiar with all of it.  
